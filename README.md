@@ -1,0 +1,24 @@
+# My React App
+
+Простий React-проект, створений за допомогою Vite.  
+Містить два базових компоненти: `Button` та `Input`, які демонструють роботу з props та обробниками подій.
+
+## 🚀 Технології
+
+- React
+- Vite
+- JavaScript (ES6+)
+
+## 🛠 Встановлення та запуск
+
+```bash
+# Клонувати репозиторій
+git clone https://github.com/Irynaqq/HW38-React-app
+
+cd my-react-app
+
+# Встановити залежності
+npm install
+
+# Запустити проект в режимі розробки
+npm run dev
