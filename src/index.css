@@ -5,7 +5,7 @@
 
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.95);
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -15,11 +15,11 @@
 
 a {
   font-weight: 500;
-  color: #f093fb;
+  color: #00d4ff;
   text-decoration: inherit;
 }
 a:hover {
-  color: #f5576c;
+  color: #00ff88;
 }
 
 body {
@@ -42,16 +42,17 @@ button {
   font-size: 1em;
   font-weight: 500;
   font-family: inherit;
-  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
   color: white;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(245, 87, 108, 0.3);
+  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.4);
 }
 button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(245, 87, 108, 0.5);
-  border-color: #ff6b9d;
+  box-shadow: 0 6px 20px rgba(255, 107, 53, 0.6);
+  background: linear-gradient(135deg, #f7931e 0%, #ff6b35 100%);
+  border-color: #ff8c42;
 }
 button:focus,
 button:focus-visible {
@@ -60,12 +61,12 @@ button:focus-visible {
 
 input {
   border-radius: 10px;
-  border: 2px solid rgba(255, 255, 255, 0.3);
+  border: 2px solid rgba(0, 212, 255, 0.3);
   padding: 0.8em 1.2em;
   font-size: 1em;
   font-weight: 400;
   font-family: inherit;
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(0, 212, 255, 0.1);
   color: white;
   backdrop-filter: blur(10px);
   transition: all 0.3s ease;
@@ -79,44 +80,47 @@ input::placeholder {
 
 input:focus {
   outline: none;
-  border-color: #f093fb;
-  background-color: rgba(255, 255, 255, 0.3);
-  box-shadow: 0 0 0 3px rgba(240, 147, 251, 0.2);
+  border-color: #00d4ff;
+  background-color: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.3);
 }
 
 input:hover {
-  border-color: rgba(255, 255, 255, 0.5);
+  border-color: rgba(0, 212, 255, 0.5);
 }
 
 @media (prefers-color-scheme: light) {
   :root {
-    color: #2d3748;
-    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+    color: #1a1a2e;
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  }
+  a {
+    color: #00a8cc;
   }
   a:hover {
-    color: #e91e63;
+    color: #0077be;
   }
   button {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
     color: white;
   }
   button:hover {
-    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    background: linear-gradient(135deg, #f7931e 0%, #ff6b35 100%);
   }
   input {
-    background-color: rgba(255, 255, 255, 0.4);
-    color: #2d3748;
-    border-color: rgba(102, 126, 234, 0.3);
+    background-color: rgba(255, 255, 255, 0.6);
+    color: #1a1a2e;
+    border-color: rgba(0, 168, 204, 0.4);
   }
   input::placeholder {
-    color: rgba(45, 55, 72, 0.5);
+    color: rgba(26, 26, 46, 0.5);
   }
   input:focus {
-    border-color: #667eea;
-    background-color: rgba(255, 255, 255, 0.6);
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+    border-color: #00a8cc;
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 0 3px rgba(0, 168, 204, 0.2);
   }
   input:hover {
-    border-color: rgba(102, 126, 234, 0.5);
+    border-color: rgba(0, 168, 204, 0.6);
   }
 }

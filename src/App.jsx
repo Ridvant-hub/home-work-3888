@@ -18,55 +18,74 @@ function App() {
 
   return (
     <div style={{ 
-      padding: '24px', 
+      padding: '32px', 
       fontFamily: 'sans-serif',
-      background: 'rgba(255, 255, 255, 0.1)',
-      borderRadius: '20px',
-      backdropFilter: 'blur(10px)',
-      boxShadow: '0 8px 32px rgba(0, 0, 0, 0.1)',
-      border: '1px solid rgba(255, 255, 255, 0.2)',
-      maxWidth: '600px',
+      background: 'rgba(255, 255, 255, 0.08)',
+      borderRadius: '24px',
+      backdropFilter: 'blur(15px)',
+      boxShadow: '0 8px 32px rgba(0, 0, 0, 0.2)',
+      border: '1px solid rgba(0, 212, 255, 0.2)',
+      maxWidth: '650px',
       margin: '0 auto'
     }}>
       <h1 style={{ 
-        background: 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
+        background: 'linear-gradient(135deg, #00d4ff 0%, #00ff88 100%)',
         WebkitBackgroundClip: 'text',
         WebkitTextFillColor: 'transparent',
         backgroundClip: 'text',
-        marginBottom: '30px'
+        marginBottom: '35px',
+        fontSize: '2.8em'
       }}>My React App</h1>
 
       <section style={{ 
         marginBottom: '30px',
-        padding: '20px',
-        background: 'rgba(255, 255, 255, 0.05)',
-        borderRadius: '15px',
-        border: '1px solid rgba(255, 255, 255, 0.1)'
+        padding: '24px',
+        background: 'rgba(0, 212, 255, 0.08)',
+        borderRadius: '18px',
+        border: '1px solid rgba(0, 212, 255, 0.2)'
       }}>
-        <h2 style={{ color: '#f093fb', marginTop: 0 }}>Input component</h2>
+        <h2 style={{ 
+          color: '#00d4ff', 
+          marginTop: 0,
+          fontSize: '1.5em',
+          marginBottom: '15px'
+        }}>Input component</h2>
         <Input
           type="text"
           placeholder="Введіть щось..."
           onChange={handleInputChange}
         />
-        <p style={{ color: 'rgba(255, 255, 255, 0.9)', marginTop: '15px' }}>
+        <p style={{ 
+          color: 'rgba(255, 255, 255, 0.9)', 
+          marginTop: '18px',
+          fontSize: '1.1em'
+        }}>
           Ви ввели: {inputValue || 'поки нічого 🙂'}
         </p>
       </section>
 
       <section style={{ 
-        padding: '20px',
-        background: 'rgba(255, 255, 255, 0.05)',
-        borderRadius: '15px',
-        border: '1px solid rgba(255, 255, 255, 0.1)'
+        padding: '24px',
+        background: 'rgba(255, 107, 53, 0.08)',
+        borderRadius: '18px',
+        border: '1px solid rgba(255, 107, 53, 0.2)'
       }}>
-        <h2 style={{ color: '#4facfe', marginTop: 0 }}>Button component</h2>
+        <h2 style={{ 
+          color: '#ff6b35', 
+          marginTop: 0,
+          fontSize: '1.5em',
+          marginBottom: '15px'
+        }}>Button component</h2>
         <Button
           text="Натисни мене"
           type="button"
           onClick={handleButtonClick}
         />
-        <p style={{ color: 'rgba(255, 255, 255, 0.9)', marginTop: '15px' }}>
+        <p style={{ 
+          color: 'rgba(255, 255, 255, 0.9)', 
+          marginTop: '18px',
+          fontSize: '1.1em'
+        }}>
           Кнопку натиснули: {clickCount} раз(и)
         </p>
       </section>
